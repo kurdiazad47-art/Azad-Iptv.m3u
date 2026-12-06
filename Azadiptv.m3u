@@ -2,8 +2,11 @@
 
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/HalowTV/Kurdish-Logo/refs/heads/main/Azadiptv.jpg" group-title="Reklam",REKLAM
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/HalowTV/Kurdish-Logo/refs/heads/main/Azadiptv.jpg" group-title="Reklam",Zerin Group TV
 https://archive.org/download/video.-guru-20250727-121557451/Video.Guru_20250727_121557451.ia.mp4
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/HalowTV/Kurdish-Logo/refs/heads/main/Azadiptv.jpg" group-title="Reklam",ONE TOP FILM
+https://archive.org/download/att.8pygsp4uty2x6s0uueetqhjeymc_8uferokbi8lfiyy_202612/att.8pyGSp4Uty2x6S0UueEtQHJEymc_8ufErOKbi8lFIyY.mp4
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/HalowTV/Kurdish-Logo/refs/heads/main/Azadiptv.jpg" group-title="Mûzik",DUHOK Music HD
 http://lol.bz:2095/qSKacq0t/qtGuTuQh/932003
