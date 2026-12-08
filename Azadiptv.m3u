@@ -45,7 +45,7 @@ http://baskhd.ddns.net:40/live/bnar4k/chunklist_w617383350.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/HalowTV/Kurdish-Logo/refs/heads/main/Azadiptv.jpg" group-title="Movies",Bnar Movies TV HD
 http://baskhd.ddns.net:40/live//bnarmovies/.bnartvhdsestmok.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/HalowTV/Kurdish-Logo/refs/heads/main/Azadiptv.jpg" group-title="Kurdish",Batifa TV HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/HalowTV/Kurdish-Logo/refs/heads/main/Azadiptv.jpg" group-title="Kurdish",Benar TV zaxo HD
 https://live20.bozztv.com/giatv/giatv-batifa/BATIFA-TV/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/HalowTV/Kurdish-Logo/refs/heads/main/Azadiptv.jpg" group-title="Kurdish",Wellat TV HD
